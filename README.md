@@ -24,9 +24,8 @@ Once you submit the form, the code cannot be applied later, so entering it upfro
 2. Type in your email address and choose a strong password. Turn on two-factor authentication right after registering — this card holds real funds.
 3. Double-check that the invitation field shows **388832**. If it's blank, paste it in manually.
 4. Confirm your email with the six-digit code sent to your inbox (check spam if needed).
-5. Submit a government-issued ID and a brief selfie video for KYC. Referred accounts usually get approved the same day.
-6. Generate your free virtual card immediately after approval. Fund it from any external wallet using USDT on TRC-20, ERC-20, or BEP-20.
-7. Attach the card to Apple Pay or Google Pay. Many users never order the physical card and rely solely on mobile wallets for contactless payments.
+5. Generate your free virtual card immediately after approval. Fund it from any external wallet using USDT on TRC-20, ERC-20, or BEP-20.
+6. Attach the card to Apple Pay or Google Pay. Many users never order the physical card and rely solely on mobile wallets for contactless payments.
 
 ## Fee Structure and Limits
 
