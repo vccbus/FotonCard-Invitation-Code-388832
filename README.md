@@ -10,8 +10,6 @@ The service offers two card tiers: a free virtual card that takes only minutes t
 
 ## Getting Started with Referral Code 388832
 
-![Foton Card Invitation Code](fotoncard-invitation-code-388832.jpg)
-
 The registration page includes a dedicated field for referral codes, positioned just below your email and password. Putting in **388832** at this step ties your account to a referral program that unlocks benefits unavailable through standard signups:
 
 - A lower issuance fee on your first metal card order
@@ -81,8 +79,6 @@ Against fiat neobanks like Wise or Revolut, Foton Card is clearly better if your
 **Which countries are supported?** Roughly 180 countries, with exclusions based on sanctions and local crypto regulations. The signup form tells you immediately if your residency qualifies.
 
 ## Funding Your Card with USDT
-
-![Foton Card Invitation Code](fotoncard-invitation-code-388832.jpg)
 
 New users most often make mistakes during funding — choosing the wrong network, overpaying on gas, or sending from an exchange that does not support the selected chain. Here is the safest and cheapest method for 2026.
 
