@@ -118,3 +118,5 @@ TRC-20 and BEP-20 deposits normally clear within 1–2 minutes. ERC-20 can take 
 ### How Much to Deposit
 
 Keep your card balance at roughly two to four weeks of expected spending and refill as needed. Holding a large balance on any centralized platform carries risk that self-custody avoids. The cost difference between funding once a month versus weekly is minimal — usually under a dollar on TRC-20.
+
+[Foton Card 邀请码388832](https://sites.google.com/view/fotoncardinvitecode388832/)
